@@ -1,0 +1,101 @@
+[
+  {
+    "id": 1765280460953,
+    "name": "Men's tracksuit unbuttoned set VY123",
+    "description": "The men's tracksuit is made of comfortable and soft material that provides freedom of movement and is perfect for sports or everyday wear. Modern cut and minimalist design make it a practical and stylish option for every day.",
+    "price": "299",
+    "imageUrl": "http://localhost:3000/uploads/1765280460851.webp",
+    "category": "tracksuits",
+    "highlight":true
+  },
+  {
+    "id": 1765280621214,
+    "name": "Men's tracksuit unbuttoned set PZ031",
+    "description": "This men's tracksuit combines functionality and style, with an elastic waistband and cuffs for an optimal fit. It is ideal for training, vacation or casual walks in the city.",
+    "price": "49",
+    "imageUrl": "http://localhost:3000/uploads/1765280621173.webp",
+    "category": "tracksuits",
+    "highlight":false
+    ,  "newProducts":true
+  },
+  {
+    "id": 1765280646044,
+    "name": "Men's tracksuit unbuttoned set PZ330",
+    "description": "Made of quality breathable material, the tracksuit provides comfort and warmth in every occasion. Simple design and discreet details make it a versatile choice for any style.",
+    "price": "45",
+    "imageUrl": "http://localhost:3000/uploads/1765280646037.webp",
+    "category": "tracksuits",
+    "highlight":true,
+      "newProducts":false
+  },
+  {
+    "id": 1765280741211,
+    "name": "Men's classic jeans",
+    "description": "Classic men's jeans with a straight fit, made from durable denim that provides comfort and durability. They are perfect for everyday wear and can be easily combined with different styles.",
+    "price": "59",
+    "imageUrl": "http://localhost:3000/uploads/1765280741197.webp",
+    "category": "jeans",
+    "highlight":false,
+      "newProducts":true
+  },
+  {
+    "id": 1765280776750,
+    "name": "Men's classic jeans PZ049",
+    "description": "Modern design of jeans with practical pockets and discreet details, an ideal combination of style and functionality. The flexible material allows freedom of movement and comfort throughout the day.",
+    "price": "85",
+    "imageUrl": "http://localhost:3000/uploads/1765280776745.webp",
+    "category": "jeans",
+    "highlight":true,
+    "newProducts":false
+  },
+  {
+    "id": 1765280810449,
+    "name": "Men's classic jeans PZ045",
+    "description": "Men's jeans with a classic cut, made of quality denim that provides comfort and durability. The perfect choice for casual combinations and everyday activities.",
+    "price": "38",
+    "imageUrl": "http://localhost:3000/uploads/1765280810396.webp",
+    "category": "jeans",
+    "highlight":false,
+      "newProducts":true
+  },
+  {
+    "id": 1765377874353,
+    "name": "Men's warm and long winter jacket with hood",
+    "description": "Men's long winter jacket with a hood, filled with thermal fiber for excellent warmth and comfort. Light, practical and ideal for cold days.",
+    "price": "199",
+    "imageUrl": "http://localhost:3000/uploads/1765377874332.webp",
+    "category": "jackets",
+    "highlight":true,
+      "newProducts":true
+  },
+  {
+    "id": 1765377912756,
+    "name": "Men's warm and long winter jacket with hood PY094",
+    "description": "Warm, comfortable and practical winter jacket with a quality lining that retains heat well. Modern cut and discreet details make it ideal for every day.",
+    "price": "278",
+    "imageUrl": "http://localhost:3000/uploads/1765377912741.webp",
+    "category": "jackets",
+    "highlight":false,
+    "newProducts":true
+  },
+  {
+    "id": 1765378079998,
+    "name": "Men's casual shoes",
+    "description": "Men's shoes with a modern design, made of durable materials that provide comfort throughout the day. The perfect choice for casual and business combinations.",
+    "price": "219",
+    "imageUrl": "http://localhost:3000/uploads/1765378079983.webp",
+    "category": "shoes",
+    "highlight":true,
+      "newProducts":true
+  },
+  {
+    "id": 1765378097366,
+    "name": "Men's casual shoes PYR 034",
+    "description": "Men's shoes with a modern design, made of durable materials that provide comfort throughout the day. The perfect choice for casual and business combinations.",
+    "price": "169",
+    "imageUrl": "http://localhost:3000/uploads/1765378097362.webp",
+    "category": "shoes",
+    "highlight":false,
+    "newProducts":true
+  }
+]

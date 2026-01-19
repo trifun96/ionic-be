@@ -1,0 +1,23 @@
+[
+  {
+    "firstName": "Trifun",
+    "lastName": "Markovic",
+    "email": "admin123@gmail.com",
+    "password": "$2b$10$dVFezNqFbDZ72o5MqtFyxe5RmbjDQVeLRjLPXh0JsxvoHFjngcEim",
+    "role": "admin"
+  },
+  {
+    "firstName": "Marko",
+    "lastName": "Nikolic",
+    "email": "marko123@gmail.com",
+    "password": "$2b$10$AnAhdGP0/Jw1m20WV/.L7OTWOIg86Y3U9urTidCpdb/owlP6i9nS2",
+    "role": "user"
+  },
+  {
+    "firstName": "Milos",
+    "lastName": "Markovic",
+    "email": "milos123@gmail.com",
+    "password": "$2b$10$aKEpoa/Yu/c6lStWhhKt2.bjjnfgbz3wYt8OMBI.d9/SB.rNtbtbG",
+    "role": "user"
+  }
+]
